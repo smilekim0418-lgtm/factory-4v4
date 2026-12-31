@@ -23,4 +23,4 @@
 - [INSTALL_GUIDE_KR.txt](./INSTALL_GUIDE_KR.txt) — 설치 및 주요 기능 요약
 - [NOTICES.txt](./NOTICES.txt) — 서드파티 고지사항
 
-> **참고:** 현재 저장소는 **비공개(Private)** 로 생성되어 있습니다. 공개(Public) 배포 전에는 포함된 `MalgunGothic.ttf` / `MalgunGothicBold.ttf` 폰트(Microsoft 저작권)의 라이선스를 확인하거나 오픈소스 한글 폰트(Noto Sans KR, Pretendard 등)로 교체하는 것을 권장합니다.
+> **참고:** 배포 빌드에는 `MalgunGothic.ttf` / `MalgunGothicBold.ttf` 폰트(Microsoft 저작권)가 포함되어 있습니다. 장기 공개 배포 시 오픈소스 한글 폰트(Noto Sans KR, Pretendard 등)로 교체를 권장합니다.
