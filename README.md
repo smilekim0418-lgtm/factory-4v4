@@ -20,7 +20,7 @@
 
 ## 포함된 문서
 - [ONLINE_MULTIPLAYER_GUIDE.md](./ONLINE_MULTIPLAYER_GUIDE.md) — 설치, LAN/Tailscale 멀티플레이어 접속, 조작 키
-- [읽어주세요_설치및실행방법.txt](./읽어주세요_설치및실행방법.txt) — 설치 및 주요 기능 요약
+- [INSTALL_GUIDE_KR.txt](./INSTALL_GUIDE_KR.txt) — 설치 및 주요 기능 요약
 - [NOTICES.txt](./NOTICES.txt) — 서드파티 고지사항
 
 > **참고:** 현재 저장소는 **비공개(Private)** 로 생성되어 있습니다. 공개(Public) 배포 전에는 포함된 `MalgunGothic.ttf` / `MalgunGothicBold.ttf` 폰트(Microsoft 저작권)의 라이선스를 확인하거나 오픈소스 한글 폰트(Noto Sans KR, Pretendard 등)로 교체하는 것을 권장합니다.
